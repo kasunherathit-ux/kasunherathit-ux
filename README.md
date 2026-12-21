@@ -2,13 +2,13 @@
 
 <h1 align="center">Hi, I'm Kasun Herath</h1>
 
-<h3 align="center">HND in Information Technology for Busines Student | NIBM, Sri Lanka</h3>
+<h3 align="center">HND in Information Technology for Business Student | NIBM, Sri Lanka</h3>
 
 <p align="center">
   <em>Interested in Business, Technology, Building Practical Solutions.</em>
 </p>
 
- About Me
+## About Me
 
 I'm currently studying HND in Information Technology for Business  at NIBM. I'm interested in exploring how technology and software can help solve real-world business problems.
 
@@ -19,13 +19,13 @@ I enjoy learning about application development, databases, business processes, a
 - Currently improving my programming and database skills.
 - Looking forward to building my first practical projects.
 
-Tools & Technologies
+## Tools & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,erp,auditing" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
- Currently Learning
+## Currently Learning
 
 - Web Development (HTML, CSS, JavaScript)
 - Java & Programming Fundamentals
@@ -33,14 +33,14 @@ Tools & Technologies
 - Business Analysis
 - Data Analytics
 
- Areas of Interest
+## Areas of Interest
 
-`Business Analysis` `Quality Assurance` `Data Analytics` `Business Information Systems` `Auditing`
+`Business Analysis` `Quality Assurance` `Data Analytics` `Business Information Systems` `Auditing` `Project Management`
 
- Connect With Me
+ ## Connect With Me
 
 <p>
-  <a href="www.linkedin.com/in/kasun-herath-239795457">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/kasun-herath-239795457">LinkedIn</a>
 </p>
 
 
