@@ -43,9 +43,7 @@ Tools & Technologies
   <a href="www.linkedin.com/in/kasun-herath-239795457">LinkedIn</a>
 </p>
 
-<p align="center">
-  <em>Learning step by step, building through practice, and growing every day.</em>
-</p>
+
 
 
 
